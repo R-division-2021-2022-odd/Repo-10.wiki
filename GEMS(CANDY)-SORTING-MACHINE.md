@@ -9,6 +9,7 @@
 |2|Wheel(gear like component)|It holds one candy in each slot and rotates with the help of a motor|https://www.instructables.com/Skittle-Sorter/|
 |3|DC Motor|For rotating the wheel like structure|https://www.instructables.com/Skittle-Sorter/|
 |4|Colour sensor|For sensing the colour of the candy|https://www.instructables.com/Skittle-Sorter/|
+|5|Servo motor|Servo motor is used to change the direction of the final pathway which drops the candy in the appropriate box|
 
 # WORKING
 The candies(unsorted) are kept in a bowl.This bowl has a hole at the bottom which lets only one candy to pass at a time.The hole is connected to a single file feed which is made of cardboard.This is wide enough to let only one candy pass at a time.After passing through this pathway the candy lands on a GEAR LIKE structure which rotates continuously with the help of a motor.After falling down from the wheel the candy reaches another pathway.There is a sensor beside this pathway.The sensor senses the colour of the candy and sends a signal to the second motor which is connected to another pathway.Based on the colour sensed by the sensor the motor rotates the final pathway which lets the candy to be dropped in the appropriate box.
