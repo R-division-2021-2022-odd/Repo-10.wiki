@@ -1,3 +1,9 @@
+
+
+
+
+
+
 |Sl No.|Components or Parts used|Working Principle Identified|
 |------|------------------------|----------------------------------------|
 |      |Electronics/Mechanical|                                          
