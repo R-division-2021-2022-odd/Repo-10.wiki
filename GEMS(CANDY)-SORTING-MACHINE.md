@@ -1,0 +1,17 @@
+# NEED STATEMENT
+* A candy factory is interested to introduce a new kind of candy packet which consists of the same colour of candy.For this they need a machine which sorts candies based on its colour.
+* The different coloured gems can be assumed as tablets of different colour to be distributed to patients.
+
+# INFORMATION COLLECTED BY VARIOUS SOURCES
+|Sl.No.|Components or Parts used|Mechanism/working Principle Identified|Links|
+|------|------------------------|--------------------------------------|-----|
+|1|Cardboard|For making the body||
+|2|Wheel(gear like component)|It holds one candy in each slot and rotates with the help of a motor||
+|3|Motors|For rotating the wheel like structure and the single file slide which drops the candy in the desired box||
+|4|Colour sensor|For sensing the colour of the candy||
+
+# WORKING
+The candies(unsorted) are kept in a bowl.This bowl has a hole at the bottom which lets only one candy to pass at a time.The hole is connected to a single file feed which is made of cardboard.This is wide enough to let only one candy pass at a time.After passing through this pathway the candy lands on a GEAR LIKE structure which rotates continuously with the help of a motor.After falling down from the wheel the candy reaches another pathway.There is a sensor beside this pathway.The sensor senses the colour of the candy and sends a signal to the second motor which is connected to another pathway.Based on the colour sensed by the sensor the motor rotates the final pathway which lets the candy to be dropped in the appropriate box.
+
+
+
