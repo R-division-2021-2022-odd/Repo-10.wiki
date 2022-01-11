@@ -7,7 +7,7 @@
 |------|------------------------|--------------------------------------|-----|
 |1|Cardboard|For making the body|https://www.instructables.com/Skittle-Sorter/|
 |2|Wheel(gear like component)|It holds one candy in each slot and rotates with the help of a motor|https://www.instructables.com/Skittle-Sorter/|
-|3|Motors|For rotating the wheel like structure and the single file slide which drops the candy in the desired box|https://www.instructables.com/Skittle-Sorter/|
+|3|DC Motor|For rotating the wheel like structure|https://www.instructables.com/Skittle-Sorter/|
 |4|Colour sensor|For sensing the colour of the candy|https://www.instructables.com/Skittle-Sorter/|
 
 # WORKING
