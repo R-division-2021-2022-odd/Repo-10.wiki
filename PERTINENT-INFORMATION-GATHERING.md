@@ -1,3 +1,9 @@
+# SORTING OF WOODEN PLATES
+
+![bcahfg](https://howtomechatronics.com/wp-content/uploads/2015/01/Automatic-Sorting-Machine1.jpg)
+
+## MATERIALS REQUIRED
+
 |S.NO|COMPONENTS OR PARTS USED|MECHANISM/WORKING PRINCIPLE IDENTIFIED|LINKS|
 |----|------------------------|--------------------------------------|-----|
 |    | ELECTRONICS MECHANICAL                                        |     |
@@ -8,3 +14,4 @@
 | 5  |PHOTOCELL| If the plate doesn't have a hole the photocell will receive less light and the motor will rotate to the other side|  
 | 6  |LED| The machine uses PLC16F628A micro-controller and it is programmed using MikroElectronika|
  
+### REFERENCE: https://howtomechatronics.com/projects/mechatronics-student-project/
