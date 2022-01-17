@@ -95,4 +95,3 @@ Design a semi-automatic eraser sorting machine based on their colours, which is 
 and user-friendly. Machine must not exceed the volume of 1.5ft X 1.5ft X 1.5ft, should be able to sort at least 5 erasers per minute, budget to build should not exceed Rs.4000 and it should work for 3hrs continuously. Machine should have LEDs as an indicator. At last erasers get collected at different storage units according to their colours.
 
 
-
