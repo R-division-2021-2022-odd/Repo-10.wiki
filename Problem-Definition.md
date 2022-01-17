@@ -45,6 +45,7 @@ Step 1: Prepare a list of design objectives
 |2.|Machine should be portable.|
 |3.|Machine should be hygienic.|
 |4.|Machine should be user-friendly.|
+|5.|It must be made up of non-toxic material.|
 
 
 ### Problem Definition version 1.1:-
@@ -67,8 +68,7 @@ Step 1: Prepare a list of design constraints
 |5.|Machine can sort one eraser at a time.|
 |6.|The machine should work for 3hrs continuously.|
 |7.|Machine should be durable for 8 to 10 uses.|
-|8.|It must be made up of non-toxic material.|
-|9.|Cost of the machine should be within Rs-4000.|
+|8.|Cost of the machine should be within Rs-4000.|
 
 ### Problem Definition version 1.2:-
 
