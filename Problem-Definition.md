@@ -17,11 +17,11 @@ A stationary requires erasers grouped on the basis of their colours. Because of 
 |6.|What should be the size of erasers used?|2cm X 2cm x 2cm|Constraint|
 |7.|Should the machine be user friendly?|Yes|Objective|
 |8.|How much machine can cost?|Try to make it within Rs 4000|Constraint|
-|9.|What is the main purpose of the machine|To sort erasers|Function|
-|10.|Will the machine detect the erasers|Yes the machine will detect erasers|Function|
-|11.|How will the erasers move to the place of detection|On a conveyer belt|Function|
-|12.|Will the machine detect the colour of the erasers|Yes the machine will detect the colour of the erasers|Function|
-|13.|Where will the erasers be collected|The erasers will be collected in different storage boxes|Function|
+|9.|What is the main purpose of the machine|To sort erasers?|Function|
+|10.|Will the machine detect the erasers|Yes the machine will detect erasers?|Function|
+|11.|How will the erasers move to the place of detection|On a conveyer belt?|Function|
+|12.|Will the machine sense the colour of the erasers|Yes the machine will sense the colour of the erasers?|Function|
+|13.|Where will the erasers be collected|The erasers will be collected in different storage boxes?|Function|
 
 ### 1.2 Basic Survey and requirements
 
