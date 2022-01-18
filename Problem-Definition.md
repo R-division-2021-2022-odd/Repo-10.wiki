@@ -94,7 +94,7 @@ Step1: Prepare a list of design functions
 
 ### Problem Definition version 1.3:-
 Design a semi-automatic eraser sorting machine based on their colours, which is able to do accurate colour sorting process, it should be portable 
-and user-friendly. Machine must not exceed the volume of 1.5ft X 1.5ft X 1.5ft, should be able to sort at least 5 erasers per minute, budget to build should not exceed Rs.4000 and it should work for 3hrs continuously. Machine should have LEDs as an indicator. At last erasers get collected at different storage units according to their colours. 
+and user-friendly. Machine must not exceed the volume of 1.5ft X 1.5ft X 1.5ft, should be able to sort at least 5 erasers per minute, budget to build should not exceed Rs.4000 and it should work for 3hrs continuously.The machine should have a conveyer belt on which the erasers move to the place of detection.The machine should have a sensor which senses the colour of the eraser.Machine should have LEDs as an indicator. At last erasers should get collected at different storage units according to their colours. 
 ![MECHANISM](https://lh3.googleusercontent.com/pw/AM-JKLWB0OX-uNa7CTesCyViCCMUSClroI1prthGfyzBlddOBJrOziOk0qkg6QpbeDWXQg1P42vagyTAuHVfstyUhAFAjfe9ITg_KFtbhwQ4DEECJJ4NkHsnHxSLrkq6qWIWPQIkMw4clQxQWWOpV0wk4ihEMQ=w976-h488-no?authuser=0)
            
 ![MECHANISM](https://lh3.googleusercontent.com/pw/AM-JKLUf5szp9rvrECiSEnFFVuwJhIYEF5B77z6LbMGJleJ5g0UVDtc8wwj_WnFLOaIybEFTbZY9X5c8cMRV4B1jDI5cBgw9RHaWeahU-5IYgbhQ2wdYDz1EyXGfT9Vp2_bNtAjCnOLv5gGL2Isb74Iz0V5LmA=w1016-h470-no?authuser=0)
