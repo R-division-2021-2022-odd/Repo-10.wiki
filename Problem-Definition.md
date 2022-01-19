@@ -20,8 +20,9 @@ A stationary requires erasers grouped on the basis of their colours. Because of 
 |9.|What is the main purpose of the machine?|To sort erasers|Function|
 |10.|Will the machine detect the erasers?|Yes the machine will detect erasers|Function|
 |11.|How will the erasers move to the place of detection?|On a conveyer belt|Function|
-|12.|Will the machine sense the colour of the erasers?|Yes the machine will sense the colour of the erasers|Function|
-|13.|Where will the erasers be collected?|The erasers will be collected in different storage boxes|Function|
+|12.|What will the motor do?|Change the direction of the conveyer belt|Function|
+|13.|Will the machine sense the colour of the erasers?|Yes the machine will sense the colour of the erasers|Function|
+|14.|Where will the erasers be collected?|The erasers will be collected in different storage boxes|Function|
 
 ### 1.2 Basic Survey and requirements
 
